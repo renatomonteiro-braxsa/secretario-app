@@ -1,0 +1,25 @@
+{
+  "name": "Secretário de Demandas",
+  "short_name": "Secretário",
+  "description": "Demandas e pendências com etapas, prazos e alertas.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EEF1EE",
+  "theme_color": "#1D6B57",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "share_target": {
+    "action": "./index.html",
+    "method": "GET",
+    "params": { "title": "title", "text": "text", "url": "url" }
+  },
+  "shortcuts": [
+    { "name": "Nova demanda", "url": "./index.html?nova=1", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
